@@ -44,7 +44,7 @@ A full-stack Retrieval-Augmented Generation app for asking questions over upload
 - **FastAPI + SQLAlchemy** backend with user authentication, per-document conversation memory and multi-LLM selection (Claude API, OpenRouter)
 - **Stack:** Python, FastAPI, LangChain, FAISS, SQLAlchemy, Claude API
 
-### 🦷 [Dental Disease Detection from Smartphone Images](https://github.com/harsheetha-2003/Dental_App3)
+### 🦷 [Dental Disease Detection from Smartphone Images](https://github.com/harsheetha-2003/Smart_dental_disease_screening_app.git)
 A deep learning screening tool to help ASHA workers gauge the seriousness of dental problems in rural areas.
 - Fine-tuned and compared **EfficientNetB0, YOLOv5 and YOLOv8** using transfer learning
 - Reached **94.68% accuracy** and **94.72% F1-score**
